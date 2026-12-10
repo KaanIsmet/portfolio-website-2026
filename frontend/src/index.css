@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #111917;
+  --foreground: #33443E;
+  --accent: #BDF39F;
+  --primary: #1d9386;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #111917;
+    --foreground: #ededed;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-primary: var(--primary);
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
