@@ -3,11 +3,11 @@ import Technologies from '../components/Technologies';
 export default function AboutPage() { 
     return (
         <>
-        <div className="w-full my-5 px-6 py-8 sm:px-12 flex flex-row items-start justify-between gap-10">
-            <div className="flex flex-1 flex-col items-start justify-center gap-4 max-w-2xl">
-                <p className="text-2xl font-bold text-accent">SOFTWARE DEVELOPER • NEWARK, NJ</p>
-                <h2 className="text-7xl font-bold">About Me</h2>
-                <div className="flex flex-col gap-4 text-xl leading-relaxed text-white/85">
+        <div className="mx-auto flex w-full max-w-7xl flex-col items-stretch justify-between gap-8 px-4 py-6 sm:px-12 sm:py-8 lg:my-5 lg:flex-row lg:items-start lg:gap-10">
+            <div className="flex min-w-0 max-w-2xl flex-1 flex-col items-start justify-center gap-4">
+                <p className="text-sm font-bold tracking-wide text-accent sm:text-xl lg:text-2xl">SOFTWARE DEVELOPER • NEWARK, NJ</p>
+                <h2 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-7xl">About Me</h2>
+                <div className="flex flex-col gap-4 text-base leading-relaxed text-white/85 sm:text-lg lg:text-xl">
                     <p>
                         I'm a software developer based in Newark, NJ. I build
                         full-stack applications and APIs, and evaluate
@@ -27,14 +27,14 @@ export default function AboutPage() {
                     </p>
                 </div>
             </div>
-            <BackgroundCard/>
+            <BackgroundCard className="w-full lg:w-auto" />
         </div>
-        <div className="w-full my-5 px-6 py-8 sm:px-12 flex flex-col items-center gap-8">
+        <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-6 px-4 py-6 sm:gap-8 sm:px-12 sm:py-8 lg:my-5">
             <div className="flex flex-col items-center gap-1 text-center">
-                <p className="text-2xl font-bold tracking-[0.18em] text-accent">
+                <p className="text-base font-bold tracking-[0.18em] text-accent sm:text-2xl">
                     TECH STACK
                 </p>
-                <h2 className="text-3xl font-bold">Tools I work with</h2>
+                <h2 className="text-2xl font-bold sm:text-3xl">Tools I work with</h2>
             </div>
             <Technologies />
         </div>

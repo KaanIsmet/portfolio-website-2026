@@ -25,16 +25,16 @@ const techs = [
 
 function TechCard({ name, src }) {
     return (
-        <Card className="flex w-full flex-col items-center justify-center gap-3 py-5 px-4 transition-colors duration-200 hover:outline-accent">
-            <img src={src} alt="" className="size-10" />
-            <p className="text-sm font-semibold text-white/90">{name}</p>
+        <Card className="flex w-full min-w-0 flex-col items-center justify-center gap-3 px-3 py-4 transition-colors duration-200 hover:outline-accent sm:px-4 sm:py-5">
+            <img src={src} alt="" className="size-8 sm:size-10" />
+            <p className="text-center text-xs font-semibold text-white/90 sm:text-sm">{name}</p>
         </Card>
     );
 }
 
 export default function Technologies() {
     return (
-        <div className="grid w-full max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+        <div className="grid w-full max-w-5xl grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5">
             {techs.map((tech) => (
                 <TechCard key={tech.name} name={tech.name} src={tech.src} />
             ))}
