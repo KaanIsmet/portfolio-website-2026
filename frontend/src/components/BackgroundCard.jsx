@@ -21,7 +21,7 @@ function Entry({ title, org, meta }) {
 export default function BackgroundCard({ children, className = "" }) {
     return (
         <Card
-            className={`w-full max-w-md shrink-0 bg-[#222A28] opacity-100 outline-white/15 ${className}`.trim()}
+            className={`w-full max-w-none bg-[#222A28] opacity-100 outline-white/15 lg:max-w-md lg:shrink-0 ${className}`.trim()}
         >
             {children}
             <div className="flex flex-col gap-6">
